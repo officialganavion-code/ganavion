@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+  }
+  html.dark {
+    background-color: #020617; /* slate-950 */
+    color-scheme: dark;
+  }
+  body {
+    @apply font-sans text-brand-ink bg-white antialiased transition-colors duration-300;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  ::selection {
+    @apply bg-brand-blue/90 text-white;
+  }
+}
+
+/* Ensure the body inverts in dark mode regardless of @layer ordering */
+html.dark body {
+  background-color: #020617; /* slate-950 */
+  color: #e2e8f0; /* slate-200 */
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto max-w-7xl px-5 sm:px-8;
+  }
+  /* SURFACES — auto dark */
+  .bg-surface { @apply bg-white dark:bg-slate-900; }
+  .bg-surface-2 { @apply bg-brand-mist dark:bg-slate-950; }
+  .bg-surface-ink { @apply bg-brand-ink dark:bg-slate-950; }
+
+  .text-heading { @apply text-brand-ink dark:text-white; }
+  .text-body { @apply text-slate-600 dark:text-slate-300; }
+  .text-muted { @apply text-slate-500 dark:text-slate-400; }
+
+  .border-card { @apply border-slate-100 dark:border-slate-800; }
+  .border-soft { @apply border-slate-200 dark:border-slate-700; }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-full bg-brand-blue px-6 py-3 font-semibold text-white shadow-soft transition-all hover:bg-brand-blueDark hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 rounded-full border-2 border-brand-blue/20 bg-white px-6 py-3 font-semibold text-brand-blue transition-all hover:border-brand-blue hover:bg-brand-blue hover:text-white dark:bg-slate-900 dark:border-brand-blueLight/30 dark:text-brand-blueLight;
+  }
+  .btn-green {
+    @apply inline-flex items-center gap-2 rounded-full bg-brand-green px-6 py-3 font-semibold text-white shadow-soft transition-all hover:bg-brand-greenDark hover:-translate-y-0.5;
+  }
+  .chip {
+    @apply inline-flex items-center gap-2 rounded-full border border-brand-blue/20 bg-brand-mist px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-blue dark:bg-slate-800 dark:border-slate-700 dark:text-brand-greenLight;
+  }
+  .card {
+    @apply rounded-3xl border border-slate-100 bg-white p-6 shadow-[0_4px_24px_-12px_rgba(15,76,159,.18)] transition-all duration-300 hover:-translate-y-2 hover:shadow-soft dark:bg-slate-900 dark:border-slate-800;
+  }
+  .gradient-text {
+    @apply bg-brand-gradient bg-clip-text text-transparent;
+  }
+  .section {
+    @apply py-20 sm:py-28;
+  }
+  .heading {
+    @apply font-display text-4xl sm:text-5xl font-bold leading-tight text-heading;
+  }
+  .subheading {
+    @apply font-display text-2xl sm:text-3xl font-bold leading-tight text-heading;
+  }
+  .input-field {
+    @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200;
+  }
+}
+
+.animated-bg {
+  background: linear-gradient(120deg, #eaf2ff 0%, #ffffff 40%, #e8f7ef 100%);
+  background-size: 200% 200%;
+  animation: bgShift 14s ease infinite;
+}
+.dark .animated-bg {
+  background: linear-gradient(120deg, #0b1228 0%, #0f172a 40%, #082420 100%);
+  background-size: 200% 200%;
+  animation: bgShift 14s ease infinite;
+}
+@keyframes bgShift {
+  0%,100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.shimmer-text {
+  /* Darker, higher-contrast gradient so it's readable on the busy video bg */
+  background: linear-gradient(90deg,#0A3A7A 0%,#178055 50%,#0A3A7A 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
+  /* Cancel any inherited text-shadow — it would render as a ghost
+     duplicate because the text fill is transparent. Use a single
+     soft drop-shadow on the text shape instead. */
+  text-shadow: none;
+  filter: drop-shadow(0 2px 10px rgba(255,255,255,.7));
+}
+.dark .shimmer-text {
+  background: linear-gradient(90deg,#7DD3FC 0%,#86EFAC 50%,#7DD3FC 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
+  text-shadow: none;
+  filter: drop-shadow(0 2px 12px rgba(0,0,0,.7));
+}
+
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* 3D perspective wrapper — apply to a parent of Tilt3DCards */
+.perspective-1000 { perspective: 1000px; }
+.perspective-1400 { perspective: 1400px; }
+
+/* Hero text readability over translucent video */
+.text-shadow-hero {
+  text-shadow: 0 2px 18px rgba(255,255,255,.55), 0 1px 2px rgba(255,255,255,.6);
+}
+.dark .text-shadow-hero {
+  text-shadow: 0 2px 22px rgba(0,0,0,.65), 0 1px 2px rgba(0,0,0,.7);
+}
+.text-shadow-soft {
+  text-shadow: 0 1px 8px rgba(255,255,255,.5);
+}
+.dark .text-shadow-soft {
+  text-shadow: 0 1px 8px rgba(0,0,0,.6);
+}
+
+/* Cube3D is now JSX-driven via Framer Motion (see components/Cube3D.jsx) */
+
+/* When language is Tamil, prefer Tamil font everywhere */
+html[lang="ta"] body,
+html[lang="ta"] h1,
+html[lang="ta"] h2,
+html[lang="ta"] h3,
+html[lang="ta"] h4,
+html[lang="ta"] button,
+html[lang="ta"] input,
+html[lang="ta"] textarea,
+html[lang="ta"] select {
+  font-family: "Noto Sans Tamil", "Inter", system-ui, sans-serif;
+}
