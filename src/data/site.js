@@ -1,19 +1,20 @@
 import {
+  FaSyringe,
+  FaProcedures,
+  FaBandAid,
   FaUserNurse,
-  FaBed,
-  FaHandHoldingMedical,
-  FaWheelchair,
-  FaStethoscope,
   FaFlask,
-  FaHome,
+  FaWheelchair,
+  FaCapsules,
   FaHeartbeat,
 } from "react-icons/fa";
 
 export const BRAND = {
-  name: "Ganavion",
+  name: "Glannvion",
+  fullName: "Glannvion Medical Care & Medical Service",
   phone: "+91 9159922165",
   phoneRaw: "+919159922165",
-  email: "care@ganavion.in",
+  email: "care@glannvion.in",
   address: "Race Course Road, Coimbatore — 641018, Tamil Nadu",
   hoursEn: "24 x 7 — Always available",
   hoursTa: "24 x 7 — எப்போதும் கிடைக்கிறது",
@@ -25,7 +26,7 @@ export const BRAND = {
   },
 };
 
-// Fallback hero video (free Pexels CDN). Replace with brand-owned mp4 anytime.
+// Hero background video (Pexels CDN, free for hotlink). Swap for brand-owned mp4 anytime.
 export const HERO_VIDEO = "https://videos.pexels.com/video-files/4122849/4122849-uhd_2560_1440_25fps.mp4";
 export const HERO_POSTER = "https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?auto=format&fit=crop&w=1600&q=80";
 
@@ -33,23 +34,23 @@ export const NAV = [
   { to: "/", key: "home" },
   { to: "/about", key: "about" },
   { to: "/services", key: "services" },
-  { to: "/doctors", key: "doctors" },
+  { to: "/doctors", key: "team" },
   { to: "/blog", key: "blog" },
   { to: "/contact", key: "contact" },
 ];
 
-export const WHY_US = ["quick", "verified", "affordable", "friendly", "team"];
+// 7 reasons — matches the PDF "Why Choose Us"
+export const WHY_US = ["experienced", "fastResponse", "affordable", "personalized", "homeVisit", "professional", "complete"];
 
+// 7 services from the official PDF
 export const SERVICES = [
-  { id: "elderly", icon: FaHandHoldingMedical, color: "from-blue-500 to-indigo-600" },
-  { id: "day", icon: FaHeartbeat, color: "from-emerald-500 to-teal-600" },
-  { id: "bedridden", icon: FaBed, color: "from-rose-500 to-pink-600" },
+  { id: "iv", icon: FaSyringe, color: "from-rose-500 to-pink-600" },
+  { id: "ryles", icon: FaProcedures, color: "from-blue-500 to-indigo-600" },
+  { id: "dressing", icon: FaBandAid, color: "from-orange-500 to-amber-600" },
   { id: "nursing", icon: FaUserNurse, color: "from-cyan-500 to-blue-600" },
-  { id: "physio", icon: FaWheelchair, color: "from-orange-500 to-amber-600" },
-  { id: "wound", icon: FaHandHoldingMedical, color: "from-fuchsia-500 to-purple-600" },
   { id: "lab", icon: FaFlask, color: "from-lime-500 to-green-600" },
-  { id: "homeDoctor", icon: FaHome, color: "from-sky-500 to-indigo-600" },
-  { id: "products", icon: FaStethoscope, color: "from-teal-500 to-cyan-600" },
+  { id: "physio", icon: FaWheelchair, color: "from-fuchsia-500 to-purple-600" },
+  { id: "products", icon: FaCapsules, color: "from-teal-500 to-cyan-600" },
 ];
 
 export const STATS = [
@@ -59,13 +60,17 @@ export const STATS = [
   { value: 9, suffix: ".4★", key: "rating" },
 ];
 
+// Real Glannvion team from the official PDF (9 members)
 export const DOCTORS = [
-  { id: "aravind", img: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80", exp: "18+", category: "general" },
-  { id: "priya", img: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80", exp: "14+", category: "geriatric" },
-  { id: "rahul", img: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80", exp: "11+", category: "physio" },
-  { id: "lakshmi", img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80", exp: "9+", category: "wound" },
-  { id: "karthik", img: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80", exp: "12+", category: "general" },
-  { id: "meera", img: "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=600&q=80", exp: "8+", category: "paediatric" },
+  { id: "kodiarasu", img: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80", category: "ot" },
+  { id: "naveen", img: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80", category: "ot" },
+  { id: "harshini", img: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80", category: "physio" },
+  { id: "balajiOt", img: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80", category: "ot" },
+  { id: "abinaya", img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80", category: "nursing" },
+  { id: "shalini", img: "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=600&q=80", category: "nursing" },
+  { id: "keerthana", img: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=80", category: "admin" },
+  { id: "charan", img: "https://images.unsplash.com/photo-1638202993928-7267aad84c31?auto=format&fit=crop&w=600&q=80", category: "ot" },
+  { id: "balajiWound", img: "https://images.unsplash.com/photo-1612531386530-97286d97c2d2?auto=format&fit=crop&w=600&q=80", category: "wound" },
 ];
 
 export const TESTIMONIAL_KEYS = ["suganya", "vimal", "anitha", "karthik"];
@@ -80,8 +85,8 @@ export const BLOG_KEYS = [
 ];
 
 export const SPECIALTIES = [
-  "Cardiology", "Neurology", "Orthopaedics", "Paediatrics",
-  "Pulmonology", "Diabetology", "Geriatric Care", "Oncology Support",
+  "IV / IM Injections", "Ryles Tube", "Catheter Care", "Wound Dressing",
+  "Home Nursing", "Lab Tests", "Physiotherapy", "Medical Products",
 ];
 
 export const VALUE_KEYS = ["compassion", "excellence", "family", "innovation", "access", "wellbeing"];

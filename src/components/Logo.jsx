@@ -23,7 +23,7 @@ export default function Logo({ className = "", textClassName = "" }) {
       </motion.div>
       <div className={`leading-none ${textClassName}`}>
         <div className="font-display text-xl font-extrabold tracking-tight">
-          <span className="text-brand-blue dark:text-brand-blueLight">GANA</span>
+          <span className="text-brand-blue dark:text-brand-blueLight">GLANN</span>
           <span className="text-brand-green dark:text-brand-greenLight">VION</span>
         </div>
         <div className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400">

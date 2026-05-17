@@ -6,7 +6,7 @@ import PageHero from "../components/PageHero.jsx";
 import { DOCTORS, BRAND } from "../data/site.js";
 import { useT } from "../context/LanguageContext.jsx";
 
-const FILTER_KEYS = ["all", "general", "geriatric", "physio", "wound", "paediatric"];
+const FILTER_KEYS = ["all", "nursing", "physio", "wound", "ot", "admin"];
 
 export default function Doctors() {
   const t = useT();
@@ -26,7 +26,7 @@ export default function Doctors() {
         chip={t.doctorsPage.hero.chip}
         title={t.doctorsPage.hero.title}
         subtitle={t.doctorsPage.hero.subtitle}
-        breadcrumbs={[t.nav.doctors]}
+        breadcrumbs={[t.nav.team]}
       />
 
       <section className="section bg-surface">
@@ -74,7 +74,7 @@ export default function Doctors() {
                   <div className="relative h-72 overflow-hidden">
                     <img src={d.img} alt={t.doctorsPage.doctors[d.id].name} className="h-full w-full object-cover transition duration-700 group-hover:scale-110" />
                     <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-ink/90 to-transparent p-5">
-                      <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur">{d.exp} yrs</span>
+                      <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur">{t.doctorsPage.doctors[d.id].role}</span>
                     </div>
                   </div>
                   <div className="p-6">

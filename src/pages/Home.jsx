@@ -535,7 +535,7 @@ export default function Home() {
                 <div className="relative h-72 overflow-hidden">
                   <img src={d.img} alt={t.doctorsPage.doctors[d.id].name} className="h-full w-full object-cover transition duration-700 group-hover:scale-110" />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-ink/90 to-transparent p-5">
-                    <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur">{d.exp} yrs</span>
+                    <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur">{t.doctorsPage.doctors[d.id].role}</span>
                   </div>
                 </div>
                 <div className="p-5">
