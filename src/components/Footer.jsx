@@ -1,12 +1,15 @@
 import { Link } from "react-router-dom";
 import { FaFacebookF, FaInstagram, FaYoutube, FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import Logo from "./Logo.jsx";
+import WaveDivider from "./WaveDivider.jsx";
 import { BRAND, NAV, SERVICES } from "../data/site.js";
 import { useT } from "../context/LanguageContext.jsx";
 
 export default function Footer() {
   const t = useT();
   return (
+    <>
+    <WaveDivider />
     <footer className="relative overflow-hidden bg-brand-ink text-slate-300 dark:bg-slate-950">
       <div className="absolute -top-32 -right-32 h-72 w-72 rounded-full bg-brand-blue/30 blur-3xl" />
       <div className="absolute -bottom-32 -left-32 h-72 w-72 rounded-full bg-brand-green/20 blur-3xl" />
@@ -87,5 +90,6 @@ export default function Footer() {
         </div>
       </div>
     </footer>
+    </>
   );
 }

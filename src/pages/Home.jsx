@@ -21,6 +21,9 @@ import SectionTitle from "../components/SectionTitle.jsx";
 import Counter from "../components/Counter.jsx";
 import Tilt3DCard from "../components/Tilt3DCard.jsx";
 import Cube3D from "../components/Cube3D.jsx";
+import ParticleField from "../components/ParticleField.jsx";
+import RevealText from "../components/RevealText.jsx";
+import MagneticButton from "../components/MagneticButton.jsx";
 import {
   WHY_US,
   SERVICES,
@@ -93,6 +96,8 @@ export default function Home() {
           <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-white/60 to-transparent dark:from-slate-950/60" />
           <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white/40 to-transparent dark:from-slate-950/40" />
           <div className="absolute inset-0 bg-hero-grid [background-size:24px_24px] opacity-25 dark:opacity-10" />
+          {/* Floating medical-molecule particle field (canvas, ~0 KB) */}
+          <ParticleField className="opacity-70 dark:opacity-90" density={60} />
         </div>
 
         <motion.div
@@ -123,18 +128,13 @@ export default function Home() {
               {t.hero.highlights}
             </motion.span>
 
-            <motion.h1
-              initial="hidden"
-              animate="show"
-              variants={stagger}
-              className="mt-6 font-display text-5xl font-extrabold leading-[1.05] text-heading text-shadow-hero sm:text-6xl lg:text-7xl"
-            >
-              <motion.span variants={fadeUp} className="block">{t.hero.titleA}</motion.span>
-              <motion.span variants={fadeUp} className="block shimmer-text">{t.hero.titleB}</motion.span>
-              <motion.span variants={fadeUp} className="mt-3 block text-2xl font-semibold text-body text-shadow-soft sm:text-3xl">
-                {t.hero.sub}
-              </motion.span>
-            </motion.h1>
+            <h1 className="mt-6 font-display text-5xl font-extrabold leading-[1.05] text-heading text-shadow-hero sm:text-6xl lg:text-7xl">
+              <span className="block"><RevealText text={t.hero.titleA} delay={0.15} /></span>
+              <span className="block shimmer-text"><RevealText text={t.hero.titleB} delay={0.35} stagger={0.07} /></span>
+              <span className="mt-3 block text-2xl font-semibold text-body text-shadow-soft sm:text-3xl">
+                <RevealText text={t.hero.sub} delay={0.75} stagger={0.04} />
+              </span>
+            </h1>
 
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -153,13 +153,17 @@ export default function Home() {
               transition={{ delay: 0.65, duration: 0.6 }}
               className="mt-8 flex flex-wrap items-center gap-3"
             >
-              <Link to="/contact" className="btn-primary group">
-                {t.common.bookCaregiver}
-                <FaArrowRight className="transition-transform group-hover:translate-x-1" />
-              </Link>
-              <a href={`tel:${BRAND.phoneRaw}`} className="btn-ghost">
-                <FaPhoneAlt /> {BRAND.phone}
-              </a>
+              <MagneticButton>
+                <Link to="/contact" className="btn-primary group neon-border">
+                  {t.common.bookCaregiver}
+                  <FaArrowRight className="transition-transform group-hover:translate-x-1" />
+                </Link>
+              </MagneticButton>
+              <MagneticButton strength={0.25}>
+                <a href={`tel:${BRAND.phoneRaw}`} className="btn-ghost">
+                  <FaPhoneAlt /> {BRAND.phone}
+                </a>
+              </MagneticButton>
             </motion.div>
 
             {/* Trust strip — avatars + rating + family count */}
@@ -623,12 +627,16 @@ export default function Home() {
             <p className="mt-4 max-w-2xl text-white/85">{t.cta.subtitle}</p>
           </div>
           <div className="flex flex-wrap items-center justify-end gap-3">
-            <a href={`tel:${BRAND.phoneRaw}`} className="rounded-full bg-white px-6 py-3 font-semibold text-brand-blue shadow-soft transition hover:-translate-y-0.5">
-              <FaPhoneAlt className="mr-2 inline" /> {BRAND.phone}
-            </a>
-            <Link to="/contact" className="rounded-full border-2 border-white px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-brand-blue">
-              {t.cta.bookOnline} <FaArrowRight className="ml-1 inline" />
-            </Link>
+            <MagneticButton>
+              <a href={`tel:${BRAND.phoneRaw}`} className="rounded-full bg-white px-6 py-3 font-semibold text-brand-blue shadow-soft transition hover:-translate-y-0.5">
+                <FaPhoneAlt className="mr-2 inline" /> {BRAND.phone}
+              </a>
+            </MagneticButton>
+            <MagneticButton>
+              <Link to="/contact" className="rounded-full border-2 border-white px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-brand-blue">
+                {t.cta.bookOnline} <FaArrowRight className="ml-1 inline" />
+              </Link>
+            </MagneticButton>
           </div>
         </div>
       </section>

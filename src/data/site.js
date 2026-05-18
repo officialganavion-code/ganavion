@@ -14,7 +14,7 @@ export const BRAND = {
   fullName: "Glannvion Medical Care & Medical Service",
   phone: "+91 9159922165",
   phoneRaw: "+919159922165",
-  email: "care@glannvion.in",
+  email: "officialganavion@gmail.com",
   address: "Race Course Road, Coimbatore — 641018, Tamil Nadu",
   hoursEn: "24 x 7 — Always available",
   hoursTa: "24 x 7 — எப்போதும் கிடைக்கிறது",
