@@ -34,6 +34,7 @@ export const NAV = [
   { to: "/", key: "home" },
   { to: "/about", key: "about" },
   { to: "/services", key: "services" },
+  { to: "/nutrition", key: "nutrition" },
   { to: "/doctors", key: "team" },
   { to: "/blog", key: "blog" },
   { to: "/contact", key: "contact" },
