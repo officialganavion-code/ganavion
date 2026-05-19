@@ -37,7 +37,7 @@ export const translations = {
       titleA: "Professional Home",
       titleB: "Healthcare at Your Door.",
       sub: "Medical support, the way your family deserves.",
-      desc: "Glannvion Medical Care brings",
+      desc: "Ganavion Medical Care brings",
       descBold: "trained nurses, physiotherapists & wound care specialists",
       descRest: "to the comfort of your home — with quick response, hygienic care and personal attention.",
       micro: { available: "Available", verified: "Verified", caregivers: "Professionals" },
@@ -54,7 +54,7 @@ export const translations = {
     howItWorks: {
       chip: "How It Works",
       title: "Quality care in three simple steps.",
-      subtitle: "Booking a Glannvion home visit is faster than ordering a cab — and the impact lasts a lifetime.",
+      subtitle: "Booking a Ganavion home visit is faster than ordering a cab — and the impact lasts a lifetime.",
       steps: {
         book: { title: "Tell us your needs", desc: "Share the patient's condition, preferred timing and location. Takes under 60 seconds." },
         match: { title: "We match the right pro", desc: "Our care advisor picks the right nurse, physio or wound care specialist for your case." },
@@ -70,7 +70,7 @@ export const translations = {
     whyUs: {
       chip: "Why Choose Us",
       title: "Quality healthcare your family deserves — at home.",
-      subtitle: "We combine clinical expertise with the warmth of human compassion. Every Glannvion professional is verified, trained and supported by our 24×7 medical team.",
+      subtitle: "We combine clinical expertise with the warmth of human compassion. Every Ganavion professional is verified, trained and supported by our 24×7 medical team.",
       items: {
         experienced:  { title: "Experienced & Verified Medical Staff", desc: "Background-checked nurses, physiotherapists and wound care specialists with proven experience." },
         fastResponse: { title: "Fast Response & Reliable Service",     desc: "We reach you quickly across Coimbatore — same-day deployment for most requests." },
@@ -84,12 +84,13 @@ export const translations = {
     services: {
       chip: "Our Services",
       title: "Complete home healthcare — everything under one roof.",
-      subtitle: "From IV injections to physiotherapy, Glannvion brings hospital-grade medical services to your doorstep.",
+      subtitle: "From IV injections to physiotherapy, Ganavion brings hospital-grade medical services to your doorstep.",
       items: {
         iv:       { title: "IV / IM Injection Services",       desc: "Safe medication administration at home by trained professionals with full infection-control protocols." },
         ryles:    { title: "Ryles Tube & Catheter Insertion",  desc: "Careful tube and catheter insertion with strict hygiene standards plus long-term follow-up care." },
         dressing: { title: "Dressing & Wound Care Management", desc: "Sterile dressings for surgical, diabetic and pressure wounds — monitored regularly for fast healing." },
         nursing:  { title: "Nursing Care at Home",             desc: "Compassionate care for elderly, bedridden and post-surgery patients including medication and monitoring." },
+        homeCare: { title: "Home Care",                        desc: "All-round daily support — bathing, feeding, mobility help, companionship and routine care for elderly & recovering patients." },
         lab:      { title: "Lab Tests at Home",                desc: "Convenient sample collection at your doorstep with NABL-accredited reports — skip the hospital queue." },
         physio:   { title: "Physiotherapy at Home",            desc: "Ortho, sports, rehab and pain management therapy — personalized plans for faster recovery." },
         products: { title: "Medical Products",                 desc: "Glucometers, thermometers, BP monitors, adult diapers and other home-care essentials at fair prices." },
@@ -105,28 +106,28 @@ export const translations = {
         "Same-day deployment across Coimbatore",
       ],
       cta1: "Explore Services",
-      cta2: "About Glannvion",
+      cta2: "About Ganavion",
     },
     doctorsSection: {
       chip: "Our Team",
       title: "Meet the professionals behind your care.",
-      subtitle: "Trained nurses, physiotherapists and wound care specialists supporting every Glannvion home visit.",
+      subtitle: "Trained nurses, physiotherapists and wound care specialists supporting every Ganavion home visit.",
     },
     testimonials: {
       chip: "Testimonials",
       title: "Stories from families we care for.",
       items: {
-        suganya: { name: "Suganya R.", place: "RS Puram, Coimbatore", text: "Glannvion's nurses cared for my father after his stroke. Punctual, kind and professional — they felt like family." },
+        suganya: { name: "Suganya R.", place: "RS Puram, Coimbatore", text: "Ganavion's nurses cared for my father after his stroke. Punctual, kind and professional — they felt like family." },
         vimal:   { name: "Vimal K.",   place: "Saibaba Colony",       text: "Booked a home physio for my mother. The therapist was excellent and her recovery has been beyond expectation." },
-        anitha:  { name: "Anitha M.",  place: "Peelamedu",            text: "From wound dressing to lab tests at home — Glannvion handled everything. Such a relief during a tough time." },
+        anitha:  { name: "Anitha M.",  place: "Peelamedu",            text: "From wound dressing to lab tests at home — Ganavion handled everything. Such a relief during a tough time." },
         karthik: { name: "Karthikeyan S.", place: "Singanallur",      text: "Their response is real. I called at 2 AM and a nurse arrived within 40 minutes. Highly recommended." },
       },
     },
     blogSection: {
       chip: "Health & Care",
       title: "From our blog",
-      subtitle: "Practical guidance from Glannvion's clinical team.",
-      pageTitle: "Practical guidance from Glannvion's clinical team.",
+      subtitle: "Practical guidance from Ganavion's clinical team.",
+      pageTitle: "Practical guidance from Ganavion's clinical team.",
       pageSubtitle: "Every article is reviewed by our nurses and physiotherapists — so you get advice you can trust at home.",
       featured: "Featured",
       items: {
@@ -140,7 +141,7 @@ export const translations = {
     },
     cta: {
       title: "Need professional medical support at home?",
-      subtitle: "Speak to a Glannvion care advisor — we'll match the right professional for your family quickly.",
+      subtitle: "Speak to a Ganavion care advisor — we'll match the right professional for your family quickly.",
       bookOnline: "Book Online",
     },
     footer: {
@@ -153,9 +154,9 @@ export const translations = {
     },
     about: {
       hero: {
-        chip: "About Glannvion",
+        chip: "About Ganavion",
         title: "Bringing professional home healthcare to every family in Coimbatore.",
-        subtitle: "Glannvion Medical Care & Medical Service is a trusted healthcare provider dedicated to improving patient well-being through professional home healthcare solutions.",
+        subtitle: "Ganavion Medical Care & Medical Service is a trusted healthcare provider dedicated to improving patient well-being through professional home healthcare solutions.",
       },
       story: {
         chip: "Our Story",
@@ -180,10 +181,10 @@ export const translations = {
         chip: "Our Journey",
         title: "From a small team to Coimbatore's trusted home-care brand.",
         items: [
-          { year: "2019", title: "Glannvion is founded",       desc: "Started with a small team of nurses serving families in RS Puram." },
+          { year: "2019", title: "Ganavion is founded",       desc: "Started with a small team of nurses serving families in RS Puram." },
           { year: "2021", title: "Crossed 250 families",        desc: "Expanded to bedridden care, physiotherapy and home doctor visits." },
           { year: "2023", title: "Lab & products launched",     desc: "Introduced NABL home lab tests and full medical equipment supply." },
-          { year: "2025", title: "100+ professional milestone", desc: "Now serving 1,500+ families monthly across Coimbatore." },
+          { year: "2025", title: "20+ professional milestone", desc: "Now serving 50+ families monthly across Coimbatore." },
         ],
       },
     },
@@ -191,7 +192,7 @@ export const translations = {
       hero: {
         chip: "Our Services",
         title: "Complete home healthcare — at your door, on call.",
-        subtitle: "From IV injections to physiotherapy, Glannvion's service catalog covers every step of your healthcare journey.",
+        subtitle: "From IV injections to physiotherapy, Ganavion's service catalog covers every step of your healthcare journey.",
       },
       packages: {
         chip: "Care Packages",
@@ -209,7 +210,7 @@ export const translations = {
     doctorsPage: {
       hero: {
         chip: "Our Team",
-        title: "Meet the Glannvion home-healthcare team.",
+        title: "Meet the Ganavion home-healthcare team.",
         subtitle: "Trained nurses, physiotherapists, wound care specialists and admin support — available for home visits, tele-consults and second opinions.",
       },
       filters: ["All", "Nursing", "Physiotherapy", "Wound Care", "OT & AT", "Admin"],
@@ -231,7 +232,7 @@ export const translations = {
       hero: {
         chip: "Contact",
         title: "Need professional medical support at home?",
-        subtitle: "Contact Glannvion Medical Care & Medical Service today — our team is ready to provide fast, reliable and compassionate healthcare for you and your family.",
+        subtitle: "Contact Ganavion Medical Care & Medical Service today — our team is ready to provide fast, reliable and compassionate healthcare for you and your family.",
       },
       form: {
         title: "Book a home visit in 60 seconds.",
@@ -242,7 +243,7 @@ export const translations = {
         service: "Service required",
         message: "Tell us more",
         placeholder: "Describe the patient's condition, location, preferred timings…",
-        success: "Thank you — a Glannvion advisor will call you within 30 minutes.",
+        success: "Thank you — a Ganavion advisor will call you within 30 minutes.",
       },
       cards: {
         call: "Call Us",
@@ -266,7 +267,7 @@ export const translations = {
         chip: "About the Specialist",
         name: "Dr. Kayalvili Ravikumar",
         role: "Bespoke Metabolic & Lifestyle Optimization Expert",
-        about: "At Glannvion, we believe health transformation is not about temporary diets or quick fixes. It is about creating a healthier lifestyle that lasts. Our mission is to guide every individual through evidence-based nutrition planning, weight management, diabetic-friendly meal strategies, and sustainable wellness habits.",
+        about: "At Ganavion, we believe health transformation is not about temporary diets or quick fixes. It is about creating a healthier lifestyle that lasts. Our mission is to guide every individual through evidence-based nutrition planning, weight management, diabetic-friendly meal strategies, and sustainable wellness habits.",
         about2: "We focus on understanding each patient's body, lifestyle, metabolism, and health goals to create personalized plans that deliver measurable and lasting results.",
         badge: "Metabolic Specialist",
       },
@@ -387,7 +388,7 @@ export const translations = {
       titleA: "தொழில்முறை வீட்டு",
       titleB: "சுகாதார சேவை உங்கள் வாசலில்.",
       sub: "உங்கள் குடும்பத்திற்கு தகுதியான மருத்துவ ஆதரவு.",
-      desc: "க்ளான்வியன் மெடிக்கல் கேர் உங்கள் வீட்டிற்கு",
+      desc: "கணவியன் மெடிக்கல் கேர் உங்கள் வீட்டிற்கு",
       descBold: "பயிற்சி பெற்ற செவிலியர்கள், பிசியோதெரபிஸ்டுகள் & காய பராமரிப்பு நிபுணர்களை",
       descRest: "கொண்டு வருகிறது — விரைவான பதில், சுகாதார பராமரிப்பு மற்றும் தனிப்பட்ட கவனத்துடன்.",
       micro: { available: "கிடைக்கிறது", verified: "சரிபார்க்கப்பட்டது", caregivers: "வல்லுநர்கள்" },
@@ -404,7 +405,7 @@ export const translations = {
     howItWorks: {
       chip: "எப்படி செயல்படுகிறது",
       title: "மூன்று எளிய படிகளில் தர பராமரிப்பு.",
-      subtitle: "க்ளான்வியன் வீட்டு வருகையை பதிவு செய்வது டாக்ஸி பதிவு செய்வதை விட வேகமானது — விளைவு வாழ்நாள் முழுவதும் நிலைக்கிறது.",
+      subtitle: "கணவியன் வீட்டு வருகையை பதிவு செய்வது டாக்ஸி பதிவு செய்வதை விட வேகமானது — விளைவு வாழ்நாள் முழுவதும் நிலைக்கிறது.",
       steps: {
         book:  { title: "உங்கள் தேவைகளை சொல்லுங்கள்", desc: "நோயாளியின் நிலை, விருப்பமான நேரம் மற்றும் இடத்தைப் பகிரவும். 60 விநாடிகளுக்கும் குறைவாக ஆகும்." },
         match: { title: "சரியான வல்லுநரை பொருத்துகிறோம்", desc: "எங்கள் பராமரிப்பு ஆலோசகர் உங்கள் வழக்குக்கு ஏற்ற செவிலியர், பிசியோ அல்லது காய பராமரிப்பு நிபுணரைத் தேர்வு செய்கிறார்." },
@@ -420,7 +421,7 @@ export const translations = {
     whyUs: {
       chip: "எங்களை ஏன் தேர்வு செய்ய வேண்டும்",
       title: "உங்கள் குடும்பத்திற்கு தகுதியான தர சுகாதாரம் — வீட்டில்.",
-      subtitle: "மருத்துவ அனுபவத்தையும் மனித அன்பின் அரவணைப்பையும் இணைக்கிறோம். ஒவ்வொரு க்ளான்வியன் வல்லுநரும் சரிபார்க்கப்பட்டு, பயிற்சி அளிக்கப்பட்டு, 24×7 மருத்துவ குழுவால் ஆதரிக்கப்படுகிறார்.",
+      subtitle: "மருத்துவ அனுபவத்தையும் மனித அன்பின் அரவணைப்பையும் இணைக்கிறோம். ஒவ்வொரு கணவியன் வல்லுநரும் சரிபார்க்கப்பட்டு, பயிற்சி அளிக்கப்பட்டு, 24×7 மருத்துவ குழுவால் ஆதரிக்கப்படுகிறார்.",
       items: {
         experienced:  { title: "அனுபவம் & சரிபார்க்கப்பட்ட மருத்துவ பணியாளர்கள்", desc: "பின்னணி சரிபார்க்கப்பட்ட செவிலியர்கள், பிசியோதெரபிஸ்டுகள் மற்றும் காய பராமரிப்பு நிபுணர்கள்." },
         fastResponse: { title: "வேகமான பதில் & நம்பகமான சேவை",                desc: "கோயம்புத்தூர் முழுவதும் விரைவில் வருகிறோம் — பெரும்பாலான கோரிக்கைகளுக்கு அதே நாள் பணி நியமனம்." },
@@ -434,12 +435,13 @@ export const translations = {
     services: {
       chip: "எங்கள் சேவைகள்",
       title: "முழுமையான வீட்டு சுகாதாரம் — அனைத்தும் ஒரே கூரையின் கீழ்.",
-      subtitle: "IV ஊசிகள் முதல் பிசியோதெரபி வரை, க்ளான்வியன் மருத்துவமனை-தர மருத்துவ சேவைகளை உங்கள் வாசலுக்கு கொண்டு வருகிறது.",
+      subtitle: "IV ஊசிகள் முதல் பிசியோதெரபி வரை, கணவியன் மருத்துவமனை-தர மருத்துவ சேவைகளை உங்கள் வாசலுக்கு கொண்டு வருகிறது.",
       items: {
         iv:       { title: "IV / IM ஊசி சேவைகள்",          desc: "முழு தொற்று-கட்டுப்பாட்டு நெறிமுறைகளுடன் பயிற்சி பெற்ற வல்லுநர்களால் வீட்டில் பாதுகாப்பான மருந்து வழங்கல்." },
         ryles:    { title: "ரைல்ஸ் டியூப் & கேதீட்டர் செருகுதல்", desc: "கடுமையான சுகாதார தரத்துடன் கவனமான டியூப் மற்றும் கேதீட்டர் செருகுதல் மற்றும் நீண்டகால தொடர் பராமரிப்பு." },
         dressing: { title: "ட்ரெஸ்ஸிங் & காய பராமரிப்பு மேலாண்மை", desc: "அறுவை சிகிச்சை, நீரிழிவு மற்றும் அழுத்த காயங்களுக்கு மலட்டுத்தன்மை கட்டுகள் — விரைவான குணமாகும் வரை கண்காணிக்கப்படுகிறது." },
         nursing:  { title: "வீட்டில் செவிலியர் பராமரிப்பு",        desc: "முதியோர், படுக்கையில் உள்ள மற்றும் அறுவை சிகிச்சைக்குப் பிந்தைய நோயாளிகளுக்கு மருந்து மற்றும் கண்காணிப்புடன் அன்பான பராமரிப்பு." },
+        homeCare: { title: "வீட்டுப் பராமரிப்பு",                desc: "முழுமையான தினசரி ஆதரவு — குளிப்பாட்டுதல், உணவளித்தல், நடமாட்ட உதவி, துணை மற்றும் முதியோர் & மீட்சி பெறும் நோயாளிகளுக்கு வழக்கமான பராமரிப்பு." },
         lab:      { title: "வீட்டில் ஆய்வக சோதனைகள்",             desc: "NABL அங்கீகாரம் பெற்ற அறிக்கைகளுடன் உங்கள் வாசலில் வசதியான மாதிரி சேகரிப்பு — மருத்துவமனை வரிசையை தவிர்க்கவும்." },
         physio:   { title: "வீட்டில் பிசியோதெரபி",                desc: "ஆர்த்தோ, விளையாட்டு, மறுவாழ்வு மற்றும் வலி மேலாண்மை சிகிச்சை — விரைவான மீட்சிக்கான தனிப்பட்ட திட்டங்கள்." },
         products: { title: "மருத்துவ பொருட்கள்",                 desc: "குளுக்கோமீட்டர்கள், தெர்மோமீட்டர்கள், BP மானிட்டர்கள், வயது வந்தவர் டயப்பர்கள் மற்றும் பிற வீட்டு பராமரிப்பு தேவைகள் நியாயமான விலையில்." },
@@ -455,28 +457,28 @@ export const translations = {
         "கோயம்புத்தூர் முழுவதும் அதே நாள் பணி நியமனம்",
       ],
       cta1: "சேவைகளை ஆராயுங்கள்",
-      cta2: "க்ளான்வியன் பற்றி",
+      cta2: "கணவியன் பற்றி",
     },
     doctorsSection: {
       chip: "எங்கள் குழு",
       title: "உங்கள் பராமரிப்பின் பின்னால் உள்ள வல்லுநர்களைச் சந்திக்கவும்.",
-      subtitle: "ஒவ்வொரு க்ளான்வியன் வீட்டு வருகையையும் ஆதரிக்கும் பயிற்சி பெற்ற செவிலியர்கள், பிசியோதெரபிஸ்டுகள் மற்றும் காய பராமரிப்பு நிபுணர்கள்.",
+      subtitle: "ஒவ்வொரு கணவியன் வீட்டு வருகையையும் ஆதரிக்கும் பயிற்சி பெற்ற செவிலியர்கள், பிசியோதெரபிஸ்டுகள் மற்றும் காய பராமரிப்பு நிபுணர்கள்.",
     },
     testimonials: {
       chip: "பாராட்டுக்கள்",
       title: "நாங்கள் பராமரிக்கும் குடும்பங்களின் கதைகள்.",
       items: {
-        suganya: { name: "சுகன்யா R.", place: "RS புரம், கோயம்புத்தூர்", text: "என் தந்தை பக்கவாதத்திற்குப் பிறகு க்ளான்வியன் செவிலியர்கள் கவனித்தனர். நேரம் தவறாமல், அன்பாக மற்றும் தொழில்முறையாக — அவர்கள் குடும்பத்தைப் போல உணர்ந்தனர்." },
+        suganya: { name: "சுகன்யா R.", place: "RS புரம், கோயம்புத்தூர்", text: "என் தந்தை பக்கவாதத்திற்குப் பிறகு கணவியன் செவிலியர்கள் கவனித்தனர். நேரம் தவறாமல், அன்பாக மற்றும் தொழில்முறையாக — அவர்கள் குடும்பத்தைப் போல உணர்ந்தனர்." },
         vimal:   { name: "விமல் K.",  place: "சாய்பாபா காலனி",        text: "என் தாய்க்கு வீட்டு பிசியோ பதிவு செய்தேன். சிகிச்சையாளர் சிறந்தவராக இருந்தார், அவரது மீட்சி எதிர்பார்ப்புக்கு அப்பாற்பட்டது." },
-        anitha:  { name: "அனிதா M.", place: "பீளமேடு",                 text: "காய ட்ரெஸ்ஸிங் முதல் வீட்டில் ஆய்வக சோதனைகள் வரை — க்ளான்வியன் அனைத்தையும் கையாண்டது. கடினமான நேரத்தில் மிகுந்த நிம்மதி." },
+        anitha:  { name: "அனிதா M.", place: "பீளமேடு",                 text: "காய ட்ரெஸ்ஸிங் முதல் வீட்டில் ஆய்வக சோதனைகள் வரை — கணவியன் அனைத்தையும் கையாண்டது. கடினமான நேரத்தில் மிகுந்த நிம்மதி." },
         karthik: { name: "கார்த்திகேயன் S.", place: "சிங்காநல்லூர்",    text: "அவர்களின் பதில் உண்மை. நான் இரவு 2 மணிக்கு அழைத்தேன், 40 நிமிடங்களுக்குள் ஒரு செவிலியர் வந்தார். மிகவும் பரிந்துரைக்கப்படுகிறது." },
       },
     },
     blogSection: {
       chip: "ஆரோக்கியம் & பராமரிப்பு",
       title: "எங்கள் வலைப்பதிவிலிருந்து",
-      subtitle: "க்ளான்வியன் மருத்துவ குழுவின் நடைமுறை வழிகாட்டுதல்.",
-      pageTitle: "க்ளான்வியன் மருத்துவ குழுவின் நடைமுறை வழிகாட்டுதல்.",
+      subtitle: "கணவியன் மருத்துவ குழுவின் நடைமுறை வழிகாட்டுதல்.",
+      pageTitle: "கணவியன் மருத்துவ குழுவின் நடைமுறை வழிகாட்டுதல்.",
       pageSubtitle: "ஒவ்வொரு கட்டுரையும் எங்கள் செவிலியர்கள் மற்றும் பிசியோதெரபிஸ்டுகளால் மறுபரிசீலனை செய்யப்படுகிறது.",
       featured: "சிறப்பு",
       items: {
@@ -490,7 +492,7 @@ export const translations = {
     },
     cta: {
       title: "வீட்டில் தொழில்முறை மருத்துவ ஆதரவு தேவையா?",
-      subtitle: "க்ளான்வியன் பராமரிப்பு ஆலோசகருடன் பேசுங்கள் — உங்கள் குடும்பத்திற்கு ஏற்ற வல்லுநரை விரைவாக பொருத்துவோம்.",
+      subtitle: "கணவியன் பராமரிப்பு ஆலோசகருடன் பேசுங்கள் — உங்கள் குடும்பத்திற்கு ஏற்ற வல்லுநரை விரைவாக பொருத்துவோம்.",
       bookOnline: "ஆன்லைனில் பதிவு செய்க",
     },
     footer: {
@@ -503,9 +505,9 @@ export const translations = {
     },
     about: {
       hero: {
-        chip: "க்ளான்வியன் பற்றி",
+        chip: "கணவியன் பற்றி",
         title: "கோயம்புத்தூரில் ஒவ்வொரு குடும்பத்திற்கும் தொழில்முறை வீட்டு சுகாதாரம்.",
-        subtitle: "க்ளான்வியன் மெடிக்கல் கேர் & மெடிக்கல் சர்வீஸ் தொழில்முறை வீட்டு சுகாதார தீர்வுகள் மூலம் நோயாளி நலனை மேம்படுத்த அர்ப்பணிக்கப்பட்ட நம்பகமான சுகாதார வழங்குநராகும்.",
+        subtitle: "கணவியன் மெடிக்கல் கேர் & மெடிக்கல் சர்வீஸ் தொழில்முறை வீட்டு சுகாதார தீர்வுகள் மூலம் நோயாளி நலனை மேம்படுத்த அர்ப்பணிக்கப்பட்ட நம்பகமான சுகாதார வழங்குநராகும்.",
       },
       story: {
         chip: "எங்கள் கதை",
@@ -530,10 +532,10 @@ export const translations = {
         chip: "எங்கள் பயணம்",
         title: "சிறிய குழுவிலிருந்து கோயம்புத்தூரின் நம்பகமான வீட்டு-பராமரிப்பு பிராண்டாக.",
         items: [
-          { year: "2019", title: "க்ளான்வியன் நிறுவப்பட்டது", desc: "RS புரத்தில் குடும்பங்களுக்கு சேவை செய்த சிறிய செவிலியர் குழுவுடன் தொடங்கப்பட்டது." },
+          { year: "2019", title: "கணவியன் நிறுவப்பட்டது", desc: "RS புரத்தில் குடும்பங்களுக்கு சேவை செய்த சிறிய செவிலியர் குழுவுடன் தொடங்கப்பட்டது." },
           { year: "2021", title: "250 குடும்பங்களை கடந்தது", desc: "படுக்கை பராமரிப்பு, உடல் சிகிச்சை மற்றும் வீட்டு மருத்துவர் வருகைகளுக்கு விரிவுபடுத்தப்பட்டது." },
           { year: "2023", title: "ஆய்வகம் & பொருட்கள் தொடங்கப்பட்டன", desc: "NABL வீட்டு ஆய்வக சோதனைகள் மற்றும் முழு மருத்துவ உபகரண வழங்கல் அறிமுகப்படுத்தப்பட்டது." },
-          { year: "2025", title: "100+ வல்லுநர் மைல்கல்", desc: "இப்போது கோயம்புத்தூர் முழுவதும் மாதந்தோறும் 1,500+ குடும்பங்களுக்கு சேவை செய்கிறது." },
+          { year: "2025", title: "20+ வல்லுநர் மைல்கல்", desc: "இப்போது கோயம்புத்தூர் முழுவதும் மாதந்தோறும் 50+ குடும்பங்களுக்கு சேவை செய்கிறது." },
         ],
       },
     },
@@ -541,7 +543,7 @@ export const translations = {
       hero: {
         chip: "எங்கள் சேவைகள்",
         title: "முழுமையான வீட்டு சுகாதாரம் — உங்கள் வாசலில், அழைப்பின் பேரில்.",
-        subtitle: "IV ஊசிகள் முதல் பிசியோதெரபி வரை, க்ளான்வியன் சேவை பட்டியல் உங்கள் சுகாதார பயணத்தின் ஒவ்வொரு படியையும் உள்ளடக்கியது.",
+        subtitle: "IV ஊசிகள் முதல் பிசியோதெரபி வரை, கணவியன் சேவை பட்டியல் உங்கள் சுகாதார பயணத்தின் ஒவ்வொரு படியையும் உள்ளடக்கியது.",
       },
       packages: {
         chip: "பராமரிப்பு திட்டங்கள்",
@@ -559,7 +561,7 @@ export const translations = {
     doctorsPage: {
       hero: {
         chip: "எங்கள் குழு",
-        title: "க்ளான்வியன் வீட்டு சுகாதார குழுவைச் சந்திக்கவும்.",
+        title: "கணவியன் வீட்டு சுகாதார குழுவைச் சந்திக்கவும்.",
         subtitle: "பயிற்சி பெற்ற செவிலியர்கள், பிசியோதெரபிஸ்டுகள், காய பராமரிப்பு நிபுணர்கள் மற்றும் நிர்வாக ஆதரவு — வீட்டு வருகைகள், டெலி-ஆலோசனைகள் மற்றும் இரண்டாவது கருத்துக்களுக்கு கிடைக்கிறார்கள்.",
       },
       filters: ["அனைத்தும்", "செவிலியர்", "பிசியோதெரபி", "காய பராமரிப்பு", "OT & AT", "நிர்வாகம்"],
@@ -581,7 +583,7 @@ export const translations = {
       hero: {
         chip: "தொடர்பு",
         title: "வீட்டில் தொழில்முறை மருத்துவ ஆதரவு தேவையா?",
-        subtitle: "இன்றே க்ளான்வியன் மெடிக்கல் கேர் & மெடிக்கல் சர்வீஸை தொடர்பு கொள்ளுங்கள் — எங்கள் குழு வேகமான, நம்பகமான மற்றும் அன்பான சுகாதார உதவியை வழங்க தயாராக உள்ளது.",
+        subtitle: "இன்றே கணவியன் மெடிக்கல் கேர் & மெடிக்கல் சர்வீஸை தொடர்பு கொள்ளுங்கள் — எங்கள் குழு வேகமான, நம்பகமான மற்றும் அன்பான சுகாதார உதவியை வழங்க தயாராக உள்ளது.",
       },
       form: {
         title: "60 விநாடிகளில் வீட்டு வருகையை பதிவு செய்க.",
@@ -592,7 +594,7 @@ export const translations = {
         service: "தேவையான சேவை",
         message: "மேலும் கூறுங்கள்",
         placeholder: "நோயாளியின் நிலை, இடம், விருப்பமான நேரங்களை விவரிக்கவும்…",
-        success: "நன்றி — க்ளான்வியன் ஆலோசகர் 30 நிமிடங்களுக்குள் உங்களை அழைப்பார்.",
+        success: "நன்றி — கணவியன் ஆலோசகர் 30 நிமிடங்களுக்குள் உங்களை அழைப்பார்.",
       },
       cards: {
         call: "அழைக்கவும்",

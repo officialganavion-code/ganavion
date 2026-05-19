@@ -4,12 +4,12 @@ const ThemeContext = createContext({ theme: "light", toggle: () => {} });
 const KEY = "ganavion-theme";
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState("light");
+  const [theme, setTheme] = useState("dark");
 
   useEffect(() => {
     const saved = localStorage.getItem(KEY);
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    setTheme(saved || (prefersDark ? "dark" : "light"));
+    // Default to dark — overrides system preference when nothing is saved
+    setTheme(saved || "dark");
   }, []);
 
   useEffect(() => {

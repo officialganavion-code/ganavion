@@ -5,14 +5,14 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0F4C9F" />
-    <meta name="description" content="Glannvion Medical Care — Your Health, Our Mission. Professional home healthcare in Coimbatore. Trained nurses, physiotherapy, wound care & lab tests at your door." />
-    <title>Glannvion Medical Care — Your Health, Our Mission</title>
+    <meta name="description" content="Ganavion Medical Care — Your Health, Our Mission. Professional home healthcare in Coimbatore. Trained nurses, physiotherapy, wound care & lab tests at your door." />
+    <title>Ganavion Medical Care — Your Health, Our Mission</title>
     <script>
       (function () {
         try {
           var t = localStorage.getItem("ganavion-theme");
-          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-          if (t === "dark" || (!t && prefersDark)) {
+          // Default to dark when nothing is saved (overrides system pref)
+          if (t === "dark" || !t) {
             document.documentElement.classList.add("dark");
           }
           var l = localStorage.getItem("ganavion-lang");

@@ -1,6 +1,6 @@
-# Glannvion · Your Health · Our Mission
+# Ganavion · Your Health · Our Mission
 
-A modern, animated hospital / home-care website for **Glannvion**, Coimbatore.
+A modern, animated hospital / home-care website for **Ganavion**, Coimbatore.
 Built with Vite + React, Tailwind CSS, Framer Motion, GSAP and a touch of CSS 3D.
 
 ---

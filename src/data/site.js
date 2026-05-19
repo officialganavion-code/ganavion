@@ -7,11 +7,12 @@ import {
   FaWheelchair,
   FaCapsules,
   FaHeartbeat,
+  FaHandHoldingHeart,
 } from "react-icons/fa";
 
 export const BRAND = {
-  name: "Glannvion",
-  fullName: "Glannvion Medical Care & Medical Service",
+  name: "Ganavion",
+  fullName: "Ganavion Medical Care & Medical Service",
   phone: "+91 9159922165",
   phoneRaw: "+919159922165",
   email: "officialganavion@gmail.com",
@@ -43,25 +44,26 @@ export const NAV = [
 // 7 reasons — matches the PDF "Why Choose Us"
 export const WHY_US = ["experienced", "fastResponse", "affordable", "personalized", "homeVisit", "professional", "complete"];
 
-// 7 services from the official PDF
+// 7 services from the official PDF + Home Care added next to Nursing
 export const SERVICES = [
   { id: "iv", icon: FaSyringe, color: "from-rose-500 to-pink-600" },
   { id: "ryles", icon: FaProcedures, color: "from-blue-500 to-indigo-600" },
   { id: "dressing", icon: FaBandAid, color: "from-orange-500 to-amber-600" },
   { id: "nursing", icon: FaUserNurse, color: "from-cyan-500 to-blue-600" },
+  { id: "homeCare", icon: FaHandHoldingHeart, color: "from-emerald-500 to-teal-600" },
   { id: "lab", icon: FaFlask, color: "from-lime-500 to-green-600" },
   { id: "physio", icon: FaWheelchair, color: "from-fuchsia-500 to-purple-600" },
   { id: "products", icon: FaCapsules, color: "from-teal-500 to-cyan-600" },
 ];
 
 export const STATS = [
-  { value: 100, suffix: "+", key: "staff" },
-  { value: 1500, suffix: "+", key: "families" },
+  { value: 20, suffix: "+", key: "staff" },
+  { value: 50, suffix: "+", key: "families" },
   { value: 24, suffix: "x7", key: "care" },
   { value: 9, suffix: ".4★", key: "rating" },
 ];
 
-// Real Glannvion team from the official PDF (9 members)
+// Real Ganavion team from the official PDF (9 members)
 export const DOCTORS = [
   { id: "kodiarasu", img: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80", category: "ot" },
   { id: "naveen", img: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80", category: "ot" },

@@ -154,9 +154,13 @@ export default function Home() {
               className="mt-8 flex flex-wrap items-center gap-3"
             >
               <MagneticButton>
-                <Link to="/contact" className="btn-primary group neon-border">
-                  {t.common.bookCaregiver}
-                  <FaArrowRight className="transition-transform group-hover:translate-x-1" />
+                <Link to="/contact" className="btn-primary group relative overflow-hidden">
+                  {/* Soft pulse ring — quiet, premium "breathing" effect */}
+                  <span aria-hidden className="absolute inset-0 -z-10 rounded-full bg-brand-blue/40 blur-md animate-pulseRing" />
+                  {/* Light sweep on hover */}
+                  <span aria-hidden className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+                  <span className="relative">{t.common.bookCaregiver}</span>
+                  <FaArrowRight className="relative transition-transform group-hover:translate-x-1" />
                 </Link>
               </MagneticButton>
               <MagneticButton strength={0.25}>
@@ -188,7 +192,7 @@ export default function Home() {
                   />
                 ))}
                 <div className="grid h-11 w-11 place-items-center rounded-full border-2 border-white bg-brand-gradient text-xs font-bold text-white shadow-sm dark:border-slate-900">
-                  +1k
+                  +50
                 </div>
               </div>
               <div>
@@ -196,61 +200,68 @@ export default function Home() {
                   {Array.from({ length: 5 }).map((_, i) => <FaStar key={i} className="text-sm" />)}
                 </div>
                 <div className="mt-0.5 text-sm text-body">
-                  <strong className="text-heading">9.4★</strong> {t.hero.ratingFrom} <strong className="text-heading">1,500+</strong> {t.hero.families}
+                  <strong className="text-heading">9.4★</strong> {t.hero.ratingFrom} <strong className="text-heading">50+</strong> {t.hero.families}
                 </div>
               </div>
             </motion.div>
           </div>
 
-          {/* Hero visual — interactive 3D cube with orbiting service icons */}
+          {/* Hero visual — interactive 3D cube with orbiting service icons.
+              Mobile (<sm): smaller stage, smaller cube, orbits hidden.
+              Desktop (sm+): full bento. */}
           <motion.div
             initial={{ opacity: 0, scale: 0.92 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
-            className="relative mx-auto aspect-square w-full max-w-[480px]"
+            className="relative mx-auto aspect-square w-full max-w-[300px] sm:max-w-[420px] lg:max-w-[480px]"
           >
             {/* Halo */}
             <div aria-hidden className="absolute inset-8 -z-10 rounded-full bg-brand-gradient opacity-25 blur-3xl" />
 
-            {/* Concentric dashed rings — slowly spinning */}
+            {/* Concentric dashed rings — hidden on small screens to declutter */}
             <motion.div
               aria-hidden
               animate={{ rotate: 360 }}
               transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
-              className="absolute inset-0 rounded-full border border-dashed border-brand-blue/25 dark:border-white/15"
+              className="absolute inset-0 hidden rounded-full border border-dashed border-brand-blue/25 sm:block dark:border-white/15"
             />
             <motion.div
               aria-hidden
               animate={{ rotate: -360 }}
               transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-              className="absolute inset-12 rounded-full border border-dashed border-brand-green/30 dark:border-brand-greenLight/25"
+              className="absolute inset-12 hidden rounded-full border border-dashed border-brand-green/30 sm:block dark:border-brand-greenLight/25"
             />
 
-            {/* Orbiting icon dots (5) */}
-            {[FaShieldAlt, FaUserCheck, FaHeartbeat, FaCalendarCheck, FaHandHoldingHeart].map((Icon, i, arr) => {
-              const angle = (i / arr.length) * 360;
-              return (
-                <motion.div
-                  key={i}
-                  className="absolute left-1/2 top-1/2 h-12 w-12"
-                  style={{ marginLeft: -24, marginTop: -24 }}
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
-                >
-                  <div
-                    style={{
-                      transform: `rotate(${angle}deg) translateX(200px) rotate(-${angle}deg)`,
-                    }}
-                    className="grid h-12 w-12 place-items-center rounded-2xl bg-white/80 text-brand-blue shadow-soft ring-1 ring-brand-blue/20 backdrop-blur-sm dark:bg-slate-900/70 dark:text-brand-greenLight dark:ring-white/10"
+            {/* Orbiting icon dots — desktop only (would crowd mobile) */}
+            <div className="absolute inset-0 hidden sm:block">
+              {[FaShieldAlt, FaUserCheck, FaHeartbeat, FaCalendarCheck, FaHandHoldingHeart].map((Icon, i, arr) => {
+                const angle = (i / arr.length) * 360;
+                return (
+                  <motion.div
+                    key={i}
+                    className="absolute left-1/2 top-1/2 h-12 w-12"
+                    style={{ marginLeft: -24, marginTop: -24 }}
+                    animate={{ rotate: 360 }}
+                    transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
                   >
-                    <Icon />
-                  </div>
-                </motion.div>
-              );
-            })}
+                    <div
+                      style={{
+                        transform: `rotate(${angle}deg) translateX(180px) rotate(-${angle}deg)`,
+                      }}
+                      className="grid h-12 w-12 place-items-center rounded-2xl bg-white/80 text-brand-blue shadow-soft ring-1 ring-brand-blue/20 backdrop-blur-sm dark:bg-slate-900/70 dark:text-brand-greenLight dark:ring-white/10"
+                    >
+                      <Icon />
+                    </div>
+                  </motion.div>
+                );
+              })}
+            </div>
 
-            {/* Cube centerpiece — interactive */}
-            <div className="absolute inset-0 grid place-items-center">
+            {/* Cube centerpiece — interactive. Smaller on mobile. */}
+            <div className="absolute inset-0 grid place-items-center sm:hidden">
+              <Cube3D size={150} interactive />
+            </div>
+            <div className="absolute inset-0 hidden place-items-center sm:grid">
               <Cube3D size={220} interactive />
             </div>
 
