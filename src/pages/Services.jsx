@@ -41,8 +41,12 @@ export default function Services() {
                     </div>
                     <h3 className="mt-5 font-display text-xl font-bold text-heading">{t.services.items[s.id].title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-body">{t.services.items[s.id].desc}</p>
-                    <Link to="/contact" className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-blue dark:text-brand-greenLight">
-                      {t.common.enquire} <FaArrowRight className="text-xs transition-transform group-hover:translate-x-1" />
+                    <Link
+                      to={s.id === "dressing" ? "/wound-care" : "/contact"}
+                      className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-blue dark:text-brand-greenLight"
+                    >
+                      {s.id === "dressing" ? t.common.learnMore : t.common.enquire}
+                      <FaArrowRight className="text-xs transition-transform group-hover:translate-x-1" />
                     </Link>
                   </div>
                 </Tilt3DCard>
@@ -80,7 +84,10 @@ export default function Services() {
                       {t.servicesPage.packages.popular}
                     </span>
                   )}
-                  <div className="text-sm font-semibold uppercase tracking-wider text-brand-green">{pkg.name}</div>
+                  {pkg.tag && (
+                    <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-green">{pkg.tag}</div>
+                  )}
+                  <div className="mt-1 font-display text-2xl font-extrabold text-heading">{pkg.name}</div>
                   <div className="mt-3 flex items-end gap-1">
                     <div className="font-display text-4xl font-extrabold text-heading">{p.price}</div>
                     <div className="text-sm text-muted">{t.servicesPage.packages.period}</div>

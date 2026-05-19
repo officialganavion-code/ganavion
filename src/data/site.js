@@ -16,7 +16,7 @@ export const BRAND = {
   phone: "+91 9159922165",
   phoneRaw: "+919159922165",
   email: "officialganavion@gmail.com",
-  address: "Race Course Road, Coimbatore — 641018, Tamil Nadu",
+  address: "Rajalakshmi Mills Bus Stop, Trichy Rd, next to VGM Hospital, Coimbatore, Tamil Nadu 641005",
   hoursEn: "24 x 7 — Always available",
   hoursTa: "24 x 7 — எப்போதும் கிடைக்கிறது",
   socials: {
@@ -95,7 +95,7 @@ export const SPECIALTIES = [
 export const VALUE_KEYS = ["compassion", "excellence", "family", "innovation", "access", "wellbeing"];
 
 export const PACKAGE_KEYS = [
-  { id: "essential", price: "₹ 12,000", popular: false },
-  { id: "premium", price: "₹ 22,000", popular: true },
-  { id: "full", price: "₹ 38,000", popular: false },
+  { id: "basic", price: "₹ 12,000", popular: false },
+  { id: "plus",  price: "₹ 22,000", popular: true  },
+  { id: "prime", price: "₹ 38,000", popular: false },
 ];
